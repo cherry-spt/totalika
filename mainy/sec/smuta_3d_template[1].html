@@ -3211,6 +3211,7 @@ function resetStudentProgress(studentKey) {
   st.bread = 50; st.garrison = 50; st.treasury = 50; st.trust = 50;
   st.currentCardIndex = 0; st.completedQuizzes = []; st.finished = false; st.eliminated = false; st.history = [];
   saveDB(db);
+  
   render();
 }
 
